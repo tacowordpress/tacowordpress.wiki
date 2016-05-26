@@ -1,5 +1,6 @@
 # Taco
-WordPress custom post types that feel like CRUD models
+
+Taco is a library for quickly creating WordPress custom post types and terms using code. Taco treats custom post types like MVC frameworks treat models.
 
 ### OOP Models
 Do you like Laravel’s Eloquent, RedBeanPHP, or Doctrine — but you work in WordPress? With Taco, WordPress custom post types look and feel like models.
